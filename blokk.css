@@ -1,0 +1,37 @@
+*{
+    color: red;
+    color: white;
+}
+#fotartalom{
+    background-color: #2F4F4E;
+    width: 80%;
+    display: block;
+    /*magrin-left:grid-auto;
+    margin-right:auto*/
+    margin: auto auto;
+}
+h1{
+    text-align: center;
+    padding-top: 60px;
+}
+.jobb img{
+    float: right;
+}
+#n2 img{
+    float: left;
+}
+div, h3{
+    clear: both;
+}
+#fotartalom div{
+    border-bottom: 1px white dotted;
+    height: 200px;
+    
+}
+img{
+    border: white 2px solid;
+    padding: 2px;
+}
+p{
+    text-align: justify;
+}
